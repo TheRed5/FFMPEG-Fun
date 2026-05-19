@@ -1,0 +1,41 @@
+[
+    {
+        "MKVFilePath":  "C:\\Video\\MyDVD.mkv",
+        "movieTitle":   "My Movie (2026)",
+        "outputPath":   "C:\\Video\\Output\\",
+        "codec":        "h264_nvenc",
+        "vidBitRate":   "3M",
+        "vidMaxRate":   "4M",
+        "vidBufSize":   "6M",
+        "audBitRate":   "256k",
+        "vidScale":     "1920",
+        "lang":         "eng",
+        "clipStart":    "0",
+        "clipLength":   "0",
+        "recycleBin":   "1",
+        "cropDetect":   "1",
+        "cloneVid":     "0",
+        "cloneAud":     "0",
+        "extension":    "mkv"
+    },
+
+    {
+        "MKVFilePath":  "C:\\Video\\MyDVD-S01E01.mkv",
+        "movieTitle":   "My TV Show - S01E01 - My Episode Title",
+        "outputPath":   "C:\\Video\\Output\\TV Shows\\My TV Show\\Season 01",
+        "codec":        "h264_nvenc",
+        "vidBitRate":   "1.5M",
+        "vidMaxRate":   "2M",
+        "vidBufSize":   "3M",
+        "audBitRate":   "128k",
+        "vidScale":     "1920",
+        "lang":         "eng",
+        "clipStart":    "0",
+        "clipLength":   "0",
+        "recycleBin":   "1",
+        "cropDetect":   "1",
+        "cloneVid":     "0",
+        "cloneAud":     "0",
+        "extension":    "mkv"
+    }
+]

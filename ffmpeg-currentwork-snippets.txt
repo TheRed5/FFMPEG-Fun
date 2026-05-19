@@ -1,0 +1,60 @@
+
+//  CLIP
+
+        "MKVFilePath":  "",
+        "movieTitle":   "",
+        "outputPath":   "",
+        "codec":        "h264_nvenc",
+        "vidBitRate":   "256k",
+        "vidMaxRate":   "1M",
+        "vidBufSize":   "2M",
+        "audBitRate":   "64k",
+        "vidScale":     "640",
+        "lang":         "eng",
+        "clipStart":    "68",
+        "clipLength":   "10",
+        "recycleBin":   "0",
+        "cropDetect":   "1",
+        "cloneVid":     "0",
+        "cloneAud":     "0"
+
+//  MOVIES
+
+        "MKVFilePath":  "",
+        "movieTitle":   "",
+        "outputPath":   "",
+        "codec":        "h264_nvenc",
+        "vidBitRate":   "3M",
+        "vidMaxRate":   "4M",
+        "vidBufSize":   "6M",
+        "audBitRate":   "256k",
+        "vidScale":     "1920",
+        "lang":         "eng",
+        "clipStart":    "0",
+        "clipLength":   "0",
+        "recycleBin":   "1",
+        "cropDetect":   "1",
+        "cloneVid":     "0",
+        "cloneAud":     "0"
+
+//  TV SHOWS
+
+        "MKVFilePath":  "",
+        "movieTitle":   "",
+        "outputPath":   "",
+        "codec":        "h264_nvenc",
+        "vidBitRate":   "1.5M",
+        "vidMaxRate":   "2M",
+        "vidBufSize":   "3M",
+        "audBitRate":   "128k",
+        "vidScale":     "1920",
+        "lang":         "eng",
+        "clipStart":    "0",
+        "clipLength":   "0",
+        "recycleBin":   "1",
+        "cropDetect":   "1",
+        "cloneVid":     "0",
+        "cloneAud":     "0"
+
+
+

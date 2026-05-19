@@ -1,0 +1,14 @@
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.log
+
+# Editor folders
+.vscode/
+.idea/
+
+# Recycle bin (just in case)
+$RECYCLE.BIN/

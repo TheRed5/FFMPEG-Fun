@@ -1,0 +1,24 @@
+# converting an AVC1 video from Samsung Ultra phone to an mp4
+
+ffmpeg -i "C:\Users\Me\Desktop\20260328_171756.mp4" -c:v h264_nvenc -preset p7 -tune hq -rc vbr -cq 16 -b:v 0 -profile:v high -pix_fmt yuv420p -c:a copy -movflags +faststart -y -metadata Title="MY TITLE" -metadata Comment="encoded by MY PC" "C:\Users\Me\Desktop\humor\test.mp4"
+
+Key settings explained (important for quality)
+	-c:v h264_nvenc 
+		→ Uses your NVIDIA GPU (fast encoding)
+	-preset p5 
+		→ Good balance (use p6 or p7 for higher quality, slower)
+	-tune hq 
+		→ Optimizes for quality
+	-rc vbr + -cq 18 + -b:v 0
+		→ This is the quality-based mode (similar to CRF in x264)
+		  Lower -cq = higher quality
+			Recommended range:
+				16 → near visually lossless
+				18 → excellent quality (good default)
+				20–22 → smaller file, still decent
+	-pix_fmt yuv420p 
+		→ Ensures compatibility (important for playback)
+	-c:a copy 
+		→ Keeps original audio untouched
+	-movflags +faststart 
+		→ Better streaming/seek performance
