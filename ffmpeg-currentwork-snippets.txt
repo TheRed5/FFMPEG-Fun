@@ -16,7 +16,8 @@
         "recycleBin":   "0",
         "cropDetect":   "1",
         "cloneVid":     "0",
-        "cloneAud":     "0"
+        "cloneAud":     "0",
+        "extension":    "mp4"
 
 //  MOVIES
 
@@ -35,7 +36,8 @@
         "recycleBin":   "1",
         "cropDetect":   "1",
         "cloneVid":     "0",
-        "cloneAud":     "0"
+        "cloneAud":     "0",
+        "extension":    "mkv"
 
 //  TV SHOWS
 
@@ -54,7 +56,8 @@
         "recycleBin":   "1",
         "cropDetect":   "1",
         "cloneVid":     "0",
-        "cloneAud":     "0"
+        "cloneAud":     "0",
+        "extension":    "mkv"
 
 
 
